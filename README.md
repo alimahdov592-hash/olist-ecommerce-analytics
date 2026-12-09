@@ -105,34 +105,6 @@ These findings highlight the importance of customer retention, product portfolio
 
 *Note: Reported figures are based on the analytical outputs and should be interpreted within the population and filtering criteria of each analysis.*
 
-## Repository Structure
-
-```text
-olist-ecommerce-analytics/
-│
-├── notebooks/
-│   ├── 01_Data_Preparation.ipynb
-│   └── 02_Ecommerce_Business_Analysis.ipynb
-│
-├── reports/
-│   ├── data_analysis_report.pdf
-│   └── dashboard_report.pdf
-│
-├── images/
-│   ├── project_overview.png
-│   ├── sales_performance.png
-│   ├── product_analytics.png
-│   ├── customer_retention.png
-│   ├── logistics.png
-│   └── customer_experience.png
-│
-├── dashboard/
-│   └── README.md
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
 
 ## Dataset
 
