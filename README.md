@@ -2,7 +2,6 @@
 
 ### End-to-End Business Analysis | Sales, Customer Behavior, Product Performance & Logistics
 
-\<p align="center">   \<strong>Turning E-commerce Data into Business Insights\</strong> \</p>
 
 ---
 
